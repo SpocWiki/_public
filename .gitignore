@@ -105,3 +105,5 @@ $RECYCLE.BIN/
 /DO NOT COMMIT/
 node_modules/
 /xLarge.public
+# Obsidian config: plan _SpocWeb.Root obsidian-footnote-hotkey (H6)
+.obsidian*/
