@@ -17,7 +17,7 @@ type: TrizContradiction
 [Triz-Principle::[[Triz-2434]]]
 - [#has_/Cons :: Information-Loss]
 
-
+`=this.has_cons`
 
 ## Confidential Links & Embeds: 
 - [[../../../../_Standards/tech/Triz/Contradict/Triz-10307+2434-Information-Loss|Triz-10307+2434-Information-Loss]] 
