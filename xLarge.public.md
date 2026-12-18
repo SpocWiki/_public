@@ -1,7 +1,7 @@
 ---
 aliases:
 - xLarge.public
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note
